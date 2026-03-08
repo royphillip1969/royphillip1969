@@ -1,16 +1,22 @@
-## Hi there 👋
+# Roy Phillip
 
-<!--
-**royphillip1969/royphillip1969** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Infrastructure & Systems Engineering Enthusiast
 
-Here are some ideas to get you started:
+I build and document enterprise-style infrastructure environments to develop hands-on experience with virtualization, networking, and system administration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+- Proxmox Virtualization
+- Active Directory Infrastructure
+- Linux Server Administration
+- Network Engineering (MikroTik)
+- Secure Remote Access (WireGuard VPN)
+
+## Featured Project
+
+Enterprise Home Lab Infrastructure
+
+This project simulates a production-style IT environment including virtualization infrastructure, identity management services, network security, storage systems, and monitoring tools.
+
+Repository:
+https://github.com/WEPGT/WEP-Global-Tech-Home-Lab-Architecture
