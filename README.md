@@ -1,22 +1,16 @@
-# Roy Phillip
+# Elroy “Roy” Phillip
 
-Infrastructure & Systems Engineering Enthusiast
+**Senior Enterprise Applications & Infrastructure Engineer · Atlanta, GA**
 
-I build and document enterprise-style infrastructure environments to develop hands-on experience with virtualization, networking, and system administration.
+I spent 26 years supporting newsroom and broadcast systems at CNN and its successor organizations. My final role was Systems Administrator. I managed Windows servers on VMware and worked with production teams and vendors to keep Avid iNEWS and teleprompter systems running around the clock.
 
-## Current Focus
+At [WEP Global Tech](https://wepgt.com), I build cloud networks and monitoring systems. I use a Proxmox lab to test Windows and Linux deployments and document recovery procedures.
 
-- Proxmox Virtualization
-- Active Directory Infrastructure
-- Linux Server Administration
-- Network Engineering (MikroTik)
-- Secure Remote Access (WireGuard VPN)
+## Selected projects
 
-## Featured Project
+- [AWS networking with Terraform](https://github.com/WEPGT/tcbc-terraform-codex-aws) — A VPC across two Availability Zones with public and private subnets, route tables and a deployment record.
+- [Linux monitoring stack](https://github.com/WEPGT/linux-monitoring-stack) — Prometheus, Node Exporter, Alertmanager and Grafana, with setup instructions and verification screenshots.
 
-Enterprise Home Lab Infrastructure
+AWS Certified Cloud Practitioner · U.S. Marine Corps veteran
 
-This project simulates a production-style IT environment including virtualization infrastructure, identity management services, network security, storage systems, and monitoring tools.
-
-Repository:
-https://github.com/WEPGT/WEP-Global-Tech-Home-Lab-Architecture
+[Résumé](https://wepgt.github.io/elroyphillip-resume/) · [LinkedIn](https://www.linkedin.com/in/elroyphillip/)
